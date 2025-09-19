@@ -1,0 +1,6 @@
+C:\Users\Alumno\source\repos\WebServices\Entidades\bin\Debug\Entidades.dll
+C:\Users\Alumno\source\repos\WebServices\Entidades\bin\Debug\Entidades.pdb
+C:\Users\Alumno\source\repos\WebServices\Entidades\obj\Debug\Entidades.csproj.AssemblyReference.cache
+C:\Users\Alumno\source\repos\WebServices\Entidades\obj\Debug\Entidades.csproj.CoreCompileInputs.cache
+C:\Users\Alumno\source\repos\WebServices\Entidades\obj\Debug\Entidades.dll
+C:\Users\Alumno\source\repos\WebServices\Entidades\obj\Debug\Entidades.pdb
